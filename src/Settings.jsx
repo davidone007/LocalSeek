@@ -1,5 +1,5 @@
 import React from 'react'
-import { MODEL_NAME } from './config'
+import MODEL_NAME from './config'
 
 export default function Settings({ open, onClose, onClear }) {
   if (!open) return null
@@ -24,13 +24,9 @@ export default function Settings({ open, onClose, onClear }) {
         <div className="field">
           <label>Acciones</label>
           <div className="row">
-            <button className="ghost" onClick={() => { onClear && onClear(); onClose && onClose(); }}>Borrar historial</button>
-            <button onClick={onClose}>Cerrar</button>
+            <button className="btn ghost" onClick={() => { onClear && onClear(); onClose && onClose(); }}>Borrar historial</button>
+            <button className="btn" onClick={onClose}>Cerrar</button>
           </div>
-        </div>
-
-        <div className="actions">
-          <button className="btn ghost" onClick={onClose}>Cerrar</button>
         </div>
       </div>
     </div>

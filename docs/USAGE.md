@@ -11,9 +11,13 @@ El frontend hace POST a `/api/generate` (proxy de Vite) con JSON del tipo:
 
 > El frontend renderiza Markdown y expresiones LaTeX (KaTeX). Si el modelo devuelve bloques `<think>...</think>`, se mostrarán como "Pensamiento" en la UI.
 
+Resumidor de texto (UI):
+- Abre el modal "Resumidor" desde el header, pega el texto, elige la longitud (breve, normal, detallado) y pulsa **Resumir**.
+- El frontend enviará el texto al modelo con un prompt de resumen y añadirá al chat el texto original (previsualizado) y el resumen generado.
+
 Ejemplo con curl (si quieres probar directamente contra Ollama):
 
-curl -s -X POST "http://localhost:11434/api/generate" -H "Content-Type: application/json" -d '{"model":"deepseek-r1:14b","prompt":"Hola, resume esto"}'
+curl -s -X POST "http://localhost:11434/api/generate" -H "Content-Type: application/json" -d '{"model":"deepseek-r1:14b","prompt":"Resume en 1 frase: <tu texto>"}'
 
 Respuesta típica: el servidor puede devolver texto completo o transmitir una secuencia de objetos JSON (NDJSON) durante la generación. El frontend soporta streaming y mostrará los tokens a medida que lleguen.
 
