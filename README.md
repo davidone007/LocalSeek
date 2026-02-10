@@ -72,5 +72,3 @@ El servidor puede devolver texto completo o una secuencia (stream) de JSON; el f
 - Añadir autenticación y control de acceso cuando sea necesario.
 
 ---
-
-Si quieres, añado instrucciones para desplegar con un pequeño backend Node/Express (proxy seguro) y guardo el historial en localStorage para que persista entre sesiones.
