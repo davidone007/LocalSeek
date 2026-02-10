@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="20" fill="url(#g)" />
+  <g fill="#fff" font-family="Inter, sans-serif">
+    <text x="64" y="110" font-size="36" font-weight="700">Deepseek — Frontend para Ollama</text>
+    <text x="64" y="160" font-size="18" opacity="0.9">Interfaz local con streaming, renderizado de Markdown y LaTeX, y configuración fija de modelo.</text>
+  </g>
+  <g transform="translate(880,60)" fill="#07102a">
+    <rect x="0" y="0" width="260" height="240" rx="12" fill="#fff" opacity="0.08" />
+    <text x="20" y="40" font-family="Inter, sans-serif" font-size="20" fill="#fff">Modelo:</text>
+    <text x="20" y="80" font-family="Inter, sans-serif" font-size="18" fill="#fff" font-weight="700">deepseek-r1:14b</text>
+  </g>
+</svg>

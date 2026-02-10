@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="320" viewBox="0 0 520 320">
+  <rect width="520" height="320" rx="12" fill="#0b1220" />
+  <g transform="translate(28,28)" font-family="Inter, sans-serif" fill="#e6eef8">
+    <text x="0" y="24" font-size="18" font-weight="700">Configuración</text>
+    <text x="0" y="54" font-size="13" opacity="0.8">Modelo actual</text>
+    <rect x="0" y="64" width="420" height="40" rx="8" fill="#07102a" stroke="#1f2937" />
+    <text x="12" y="90" font-size="14">deepseek-r1:14b</text>
+
+    <rect x="0" y="120" width="180" height="36" rx="8" fill="#7c3aed" />
+    <text x="20" y="145" font-size="14" fill="#fff">Copiar</text>
+    <rect x="200" y="120" width="200" height="36" rx="8" fill="#0b1220" stroke="#374151" />
+    <text x="220" y="145" font-size="14">Borrar historial</text>
+  </g>
+</svg>
