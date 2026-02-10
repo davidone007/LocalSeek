@@ -1,0 +1,77 @@
+# Node modules
+node_modules/
+
+# Production build
+/dist
+/build
+/.vite
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Runtime cache
+.cache/
+.vscode/
+.idea/
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+coverage/**/*.json
+
+# Misc
+*.tgz
+*.local
+*.tmp
+
+# Editor specific
+*.sublime-workspace
+*.sublime-project
+
+# Optional: lockfiles are usually committed; uncomment to ignore
+# package-lock.json
+# yarn.lock
+
+# Ignore build outputs from other frameworks if present
+/.next
+/out
+
+# Ignore generated docs (if you generate docs)
+/.docz
+/.vitepress
+
+# Node tool caches
+.eslintcache
+.nyc_output
+
+# Docker
+docker-compose.override.yml
+
+# Mac Finder
+.AppleDouble
+.LSOverride
+
+# Thumbnails and trash
+._*
+.Trashes
+
+# End of .gitignore
