@@ -67,8 +67,4 @@ curl -s -X POST "http://localhost:11434/api/generate" -H "Content-Type: applicat
 
 El servidor puede devolver texto completo o una secuencia (stream) de JSON; el frontend soporta ambas modalidades.
 
-## Notas de producción
-- No uses el proxy de Vite en producción; crea un backend que reenvíe las solicitudes a Ollama de forma segura.
-- Añadir autenticación y control de acceso cuando sea necesario.
-
 ---
